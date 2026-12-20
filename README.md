@@ -6,18 +6,18 @@ FitHome은 예산과 출근지, 가구 유형에 맞춰 서울의 아파트 단�
 
 [<img src="docs/images/home.jpg" width="800" alt="FitHome 첫 화면. 맞춤형 아파트 추천 서비스 소개와 지도 미리보기, 내 조건으로 매칭하기 버튼">](docs/images/home.jpg)
 
-[발표자료 PDF](docs/presentation.pdf) · [실행 방법](docs/development.md#빠른-시작) · [시스템 구조도](docs/development.md#동작-구조)
+[발표자료 PDF](docs/presentation.pdf)
 
 ## 공모전 및 프로젝트 개요
 
 | 항목 | 내용 |
 | --- | --- |
 | 공모전 | 2026 모두의 창업 대학리그 해커톤 |
-| 주최 |  |
+| 주최 | 중소벤처기업부 |
 | 팀명 | NOVA |
 | 참여 인원 | 3명 |
 | 작업 기간 |  |
-| 수상 실적 | [🏆 창의상](docs/award.pdf) |
+| 수상 실적 | [🏆수상](docs/award.pdf) |
 
 ## 연구 배경
 
