@@ -4,7 +4,7 @@
 
 FitHome은 예산과 출근지, 가구 유형에 맞춰 서울의 아파트 단지를 추천한다. 지도에서 단지별 통근 경로와 주변 시설을 비교하고, 전세 계약 전 확인할 항목을 살펴보며 **직접 방문할 집을 추릴 수 있다.**
 
-<img src="app/assets/home-preview.png" width="800" alt="서울숲아이파크리버포레의 통근·주거비·생활 인프라·안전 점수와 주변 아파트를 함께 보여주는 지도">
+[<img src="docs/images/home.jpg" width="800" alt="FitHome 첫 화면. 맞춤형 아파트 추천 서비스 소개와 지도 미리보기, 내 조건으로 매칭하기 버튼">](docs/images/home.jpg)
 
 [발표자료 PDF](docs/presentation.pdf) · [실행 방법](docs/development.md#빠른-시작) · [시스템 구조도](docs/development.md#동작-구조)
 
