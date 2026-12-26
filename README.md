@@ -4,6 +4,8 @@
 
 [MoveValue](https://github.com/ljh02/MoveValue#아파트-추천-방식)에서는 주거비와 통근 시간, 생활환경을 비교해 아파트를 추천하였다. FitHome에서는 이용자가 고른 매물을 직접 방문하면 **공인중개사무소가 건당 이용료를 지불하는 수익 모델**을 설계하고, 이용자 모집비를 회수할 수 있는 조건을 분석하였다.
 
+[<img src="docs/images/cover.png" width="800" alt="2026 모두의 창업 대학리그 해커톤 NOVA팀 FitHome 발표자료 표지">](docs/presentation.pdf)
+
 [발표자료 PDF](docs/presentation.pdf)
 
 ## 공모전 및 프로젝트 개요
